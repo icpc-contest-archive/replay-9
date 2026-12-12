@@ -1,0 +1,24 @@
+<svg width="706" height="686" viewBox="0 0 706 686" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M228.5 363.57V7.21018V7.1874V3.5H646.767C675.76 3.5 699.527 25.4929 702.25 53.6065C702.355 54.7924 702.431 55.9959 702.47 57.2227L505.587 184.479L228.5 363.57Z" stroke="url(#paint0_linear_674_1979)" stroke-opacity="0.05" stroke-width="7"/>
+<path d="M156.5 7.19016V226.963V368.362L3.5 467.56V215.314V59.1292C3.5 28.4228 28.4311 3.5 59.1557 3.5H156.5V7.19016Z" stroke="url(#paint1_linear_674_1979)" stroke-opacity="0.05" stroke-width="7"/>
+<path d="M509.374 236.304L702.5 111.26V520.079C702.5 550.811 677.514 575.764 646.718 575.764H465.526H459.859L462.396 580.832L489.124 634.201L490.091 636.134H492.253H551.315C575.845 636.134 595.636 655.924 595.636 680.379V682.5H228.5V636.134H278.48H280.642L281.61 634.201L308.337 580.832L310.875 575.764H305.208H228.5V525.898V418.155L509.374 236.304L507.471 233.366L509.374 236.304Z" stroke="url(#paint2_linear_674_1979)" stroke-opacity="0.05" stroke-width="7"/>
+<path d="M3.55198 518.638L156.5 419.442V522.637V572.5H59.1963C29.0752 572.5 4.51314 548.535 3.55198 518.638Z" stroke="url(#paint3_linear_674_1979)" stroke-opacity="0.05" stroke-width="7"/>
+<defs>
+<linearGradient id="paint0_linear_674_1979" x1="225" y1="185" x2="706" y2="185" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00274E"/>
+<stop offset="1" stop-color="#2323FF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_674_1979" x1="0" y1="237" x2="160" y2="237" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00274E"/>
+<stop offset="1" stop-color="#2323FF"/>
+</linearGradient>
+<linearGradient id="paint2_linear_674_1979" x1="225" y1="392.5" x2="706" y2="392.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00274E"/>
+<stop offset="1" stop-color="#2323FF"/>
+</linearGradient>
+<linearGradient id="paint3_linear_674_1979" x1="0" y1="494.5" x2="160" y2="494.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00274E"/>
+<stop offset="1" stop-color="#2323FF"/>
+</linearGradient>
+</defs>
+</svg>

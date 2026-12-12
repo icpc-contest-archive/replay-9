@@ -1,0 +1,78 @@
+<meta charset="utf-8">
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://contest.sgu.ru/history/acm-icpc/standings-2025-qual-southern-neerc_files/EventCatcher.js.download">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+function EventCatcher(host, channels) {
+    const eventCatcher = this;
+
+    eventCatcher.host = window.standaloneContest ? undefined : host;
+    eventCatcher.channels = [];
+    eventCatcher.eventBusSubscriptions = [];
+    eventCatcher.pushstream = null;
+
+    eventCatcher.addChannel = function (channel) {
+        if (channel && channel.length > 4 && eventCatcher.channels.indexOf(channel) < 0) {
+            info("Adding the channel '" + channel + "'.");
+            eventCatcher.channels.push(channel);
+            eventCatcher.pushstream.addChannel(channel);
+        } else {
+            info("Skipping the channel '" + channel + "'.");
+        }
+    };
+
+    eventCatcher.onMessageReceived = function (text, id, channel) {
+        info("Got '" + text + "' by " + eventCatcher.host + "@" + channel + ".");
+        if (text && eventCatcher.eventBusSubscriptions[channel]) {
+            const json = JSON.parse(text);
+            for (const h in eventCatcher.eventBusSubscriptions[channel]) {
+                if (eventCatcher.eventBusSubscriptions[channel].hasOwnProperty(h)) {
+                    eventCatcher.eventBusSubscriptions[channel][h](json);
+                }
+            }
+        }
+    };
+
+    eventCatcher.onStatusChanged = function (state) {
+        if (state === PushStream.OPEN) {
+            info("Connected!")
+        } else {
+            info("Disconnected.")
+        }
+    };
+
+    eventCatcher.subscribe = function (channel, handler) {
+        if (eventCatcher.eventBusSubscriptions[channel] === undefined) {
+            eventCatcher.eventBusSubscriptions[channel] = [];
+        }
+        eventCatcher.eventBusSubscriptions[channel].push(handler);
+    };
+
+    eventCatcher.disconnect = function () {
+        eventCatcher.pushstream.disconnect();
+    };
+
+    const useSSL = window.location.href.indexOf("https://") === 0;
+    eventCatcher.pushstream = new PushStream({
+        useSSL: useSSL,
+        host: host,
+        port: useSSL ? 443 : 80,
+        modes: "websocket|eventsource|longpolling",
+        autoReconnect: true,
+        reconnectOnChannelUnavailableInterval: 1000,
+        reconnectOnTimeoutInterval: 1000
+    });
+
+    eventCatcher.pushstream.onmessage = eventCatcher.onMessageReceived;
+    eventCatcher.pushstream.onstatuschange = eventCatcher.onStatusChanged;
+
+    channels.forEach(function(channel) {
+        eventCatcher.addChannel(channel);
+    });
+
+    if (eventCatcher.channels.length > 0) {
+        eventCatcher.pushstream.connect();
+    }
+}
+
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://contest.sgu.ru/history/acm-icpc/standings-2025-qual-southern-neerc_files/EventCatcher.js.download">https://contest.sgu.ru/history/acm-icpc/standings-2025-qual-southern-neerc_files/EventCatcher.js.dow</a> (live crawl 2026-09-05; website copy, 49 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/south-russia-2025.html">south-russia-2025</a> &middot; <a href="https://web.archive.org/web/*/https://contest.sgu.ru/history/acm-icpc/standings-2025-qual-southern-neerc_files/EventCatcher.js.download">wayback</a> &middot; <a href="https://contest.sgu.ru/history/acm-icpc/standings-2025-qual-southern-neerc_files/EventCatcher.js.download">live</a></div>

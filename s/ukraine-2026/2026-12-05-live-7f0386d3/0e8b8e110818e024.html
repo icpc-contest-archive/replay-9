@@ -1,0 +1,1996 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://icpc.in.ua/2026/voting/2/vote/4/">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    
+    
+    
+    <title>Приклад із циклами (45 бюлетенів) — Голосування</title>
+    <link rel="icon" href="https://icpc.in.ua/static/favicon.de28df04192b.ico" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="https://icpc.in.ua/static/favicon.ae40ca4c18c7.svg">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://icpc.in.ua/static/favicon-16.22a5d365b74d.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://icpc.in.ua/static/favicon-32.2f2312d8f072.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="https://icpc.in.ua/static/favicon-48.bbdd16181b1d.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="https://icpc.in.ua/static/favicon-96.3718f2bb1e75.png">
+    <link rel="apple-touch-icon" href="https://icpc.in.ua/static/apple-touch-icon.734beb30fcd6.png">
+    <link rel="manifest" href="https://icpc.in.ua/static/site.4d692bfca809.webmanifest">
+    <meta name="theme-color" content="#004275">
+    
+
+<link rel="stylesheet" type="text/css" href="https://icpc.in.ua/static/css/dist/styles.a7562f6c993c.css">
+
+</head>
+<body class="min-h-screen flex flex-col bg-slate-50 text-slate-800 antialiased">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://icpc.in.ua/2026/voting/2/vote/4/">https://icpc.in.ua/2026/voting/2/vote/4/</a> (live crawl 2026-12-04; website copy, 42 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/ukraine-2026.html">ukraine-2026</a> &middot; <a href="https://web.archive.org/web/*/https://icpc.in.ua/2026/voting/2/vote/4/">wayback</a> &middot; <a href="https://icpc.in.ua/2026/voting/2/vote/4/">live</a></div>
+
+    <header class="bg-brand text-white shadow">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <a href="24a4b6b41377c1c0.html" class="flex items-center gap-2.5 text-xl font-bold tracking-tight">
+                
+                <span class="grid place-items-center shrink-0 w-10 h-10 rounded-lg bg-white">
+                    <img src="https://icpc.in.ua/static/img/ucpc-mark-icpc.77f2536da12b.svg" alt=""
+                         class="h-7 w-auto" width="254" height="285">
+                </span>
+                <span>UCPC <span class="font-medium">Україна</span></span>
+            </a>
+            <nav class="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm font-medium">
+                <a href="24a4b6b41377c1c0.html" class="hover:text-yellow-300 transition-colors">Головна</a>
+                <a href="ebae11d5db1d8161.html" class="hover:text-yellow-300 transition-colors">Команди</a>
+                <a href="e1b038cd9f5513dc.html" class="hover:text-yellow-300 transition-colors">Результати</a>
+                <a href="a5e7bbfd5af3741d.html" class="hover:text-yellow-300 transition-colors">Положення</a>
+                
+                    <a href="efdaf5de23b1fca9.html" class="hover:text-yellow-300 transition-colors">Регламент</a>
+                
+                    <a href="1145e82e8f5337bc.html" class="hover:text-yellow-300 transition-colors">Завдання</a>
+                
+                    <a href="6249e77de8e64530.html" class="hover:text-yellow-300 transition-colors">Контакти</a>
+                
+                
+                <details class="relative">
+                    <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-yellow-300 transition-colors">
+                        Інше ▾
+                    </summary>
+                    <div class="absolute right-0 mt-2 min-w-[11rem] rounded-lg bg-white py-1 text-slate-800 shadow-lg z-10">
+                        <a href="14c2f9c16f95f1db.html"
+                           class="block px-4 py-1.5 hover:bg-slate-100">Реєстрація</a>
+                        <a href="4e91a2aed1d823a4.html"
+                           class="block px-4 py-1.5 hover:bg-slate-100">Голосування</a>
+                        <a href="536e687d41779229.html"
+                           class="block px-4 py-1.5 hover:bg-slate-100">Заклади освіти</a>
+                        <a href="daeebd59e9e12e2f.html"
+                           class="block px-4 py-1.5 hover:bg-slate-100">Статистика</a>
+                        <a href="9b1432d19a026e8d.html"
+                           class="block px-4 py-1.5 hover:bg-slate-100">Перевірка TRD</a>
+                    </div>
+                </details>
+                
+                <details class="relative">
+                    <summary class="cursor-pointer list-none [&::-webkit-details-marker]:hidden hover:text-yellow-300 transition-colors">
+                        2026 ▾
+                    </summary>
+                    <div class="absolute right-0 mt-2 min-w-[6rem] rounded-lg bg-white py-1 text-slate-800 shadow-lg z-10">
+                        
+                            <a href="0e8b8e110818e024.html"
+                               class="block px-4 py-1.5 hover:bg-slate-100 font-semibold text-brand">
+                                2026
+                            </a>
+                        
+                            <a href="https://icpc.in.ua/2025/voting/2/vote/4/"
+                               class="block px-4 py-1.5 hover:bg-slate-100 ">
+                                2025
+                            </a>
+                        
+                    </div>
+                </details>
+                
+                <a href="99eff373a4efd04f.html" class="hover:text-yellow-300 transition-colors">Кабінет</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1 w-full">
+        <div class="max-w-5xl mx-auto px-4 py-10">
+            
+<div class="mb-6">
+    <a href="499bf065ea1430ea.html" class="text-sm text-slate-500 hover:text-brand">← Демонстрація підрахунку (метод Шульце)</a>
+    <div class="mt-2 flex flex-wrap items-center gap-3">
+        <h1 class="text-2xl font-bold text-brand">Приклад із циклами (45 бюлетенів)</h1>
+        <span class="inline-block rounded-full px-2 py-0.5 text-xs whitespace-nowrap
+    bg-slate-100 text-slate-600">
+    Завершене
+</span>
+
+    </div>
+    <p class="text-xs text-slate-500 mt-1">
+        Метод Шульце · Таємне ·
+        09 липня 2026 р. 00:38 — 10 липня 2026 р. 00:38
+    </p>
+    <div class="mt-3 text-slate-700 [&_a]:text-brand-light [&_a]:underline"><p>Класичний приклад: є цикли переваг і немає переможця за Кондорсе; метод Шульце все одно дає однозначний порядок (переможець — Кандидат E).</p></div>
+</div>
+
+
+
+
+
+<section class="mb-8">
+    <h2 class="text-lg font-semibold text-slate-800 mb-2">
+        Участь <span class="text-sm font-normal text-slate-500">(45 / 45 голосів подано)</span>
+    </h2>
+    <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+        <table class="min-w-full text-sm">
+            <thead class="bg-slate-100 text-slate-600 text-left">
+                <tr>
+                    <th class="px-4 py-2 font-semibold">Член зборів</th>
+                    <th class="px-4 py-2 font-semibold">Тип</th>
+                    <th class="px-4 py-2 font-semibold text-right">Проголосовано</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-100">
+                
+                <tr>
+                    <td class="px-4 py-2 text-slate-800">Демо-виборці</td>
+                    <td class="px-4 py-2 text-slate-500 text-xs">Тренер команди</td>
+                    <td class="px-4 py-2 text-right tabular-nums">
+                        <span class="text-green-600">✓ 45/45</span>
+                        
+                    </td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section>
+    <h2 class="text-lg font-semibold text-slate-800 mb-2">Результати</h2>
+
+    
+
+        
+
+        
+        <div class="rounded-xl border border-slate-200 bg-white p-5">
+            
+            
+            <p class="mb-3">Переможець (метод Шульце): <strong class="text-brand">Кандидат E</strong></p>
+            
+            <p class="text-sm text-slate-500 mb-2">Підсумковий рейтинг (метод Шульце):</p>
+            <table class="w-full text-sm">
+                <thead><tr class="text-left text-slate-500">
+                    <th class="py-1 font-semibold w-10">#</th>
+                    <th class="py-1 font-semibold">Кандидат</th>
+                    <th class="py-1 font-semibold text-right">Схвалень</th>
+                </tr></thead>
+                <tbody>
+                    
+                    <tr class="border-t border-slate-100 font-semibold text-brand">
+                        <td class="py-1 tabular-nums text-slate-400">1</td>
+                        <td class="py-1">Кандидат E</td>
+                        <td class="py-1 text-right tabular-nums">16</td>
+                    </tr>
+                    
+                    <tr class="border-t border-slate-100 ">
+                        <td class="py-1 tabular-nums text-slate-400">2</td>
+                        <td class="py-1">Кандидат A</td>
+                        <td class="py-1 text-right tabular-nums">20</td>
+                    </tr>
+                    
+                    <tr class="border-t border-slate-100 ">
+                        <td class="py-1 tabular-nums text-slate-400">3</td>
+                        <td class="py-1">Кандидат C</td>
+                        <td class="py-1 text-right tabular-nums">24</td>
+                    </tr>
+                    
+                    <tr class="border-t border-slate-100 ">
+                        <td class="py-1 tabular-nums text-slate-400">4</td>
+                        <td class="py-1">Кандидат B</td>
+                        <td class="py-1 text-right tabular-nums">18</td>
+                    </tr>
+                    
+                    <tr class="border-t border-slate-100 ">
+                        <td class="py-1 tabular-nums text-slate-400">5</td>
+                        <td class="py-1">Кандидат D</td>
+                        <td class="py-1 text-right tabular-nums">12</td>
+                    </tr>
+                    
+                </tbody>
+            </table>
+            <p class="text-xs text-slate-400 mt-2">Бюлетенів: 45</p>
+            
+        </div>
+
+        
+        <details class="mt-4 rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm">
+            <summary class="cursor-pointer font-semibold text-slate-700">Як читати ці результати — пояснення термінів</summary>
+            <div class="mt-3 space-y-2 text-slate-600">
+                <p><strong>Пряме порівняння (кожен з кожним).</strong> Для кожної пари кандидатів рахуємо, скільки бюлетенів поставили одного вище за іншого. Хто набрав більше — перемагає в цій парі.</p>
+                <p><strong>Ланцюжок перемог (шлях переваги).</strong> Послідовність, як-от A → B → C, де кожен перемагає наступного напряму. Так перевага «передається»: якщо A кращий за B, а B — за C, то A має шлях і до C.</p>
+                <p><strong>Сила шляху.</strong> Сила ланцюжка — це його <strong>найслабша ланка</strong> (найменша перемога в ньому). «Найсильніший шлях» від одного кандидата до іншого — це ланцюжок із найбільшою такою найслабшою ланкою.</p>
+                <p><strong>Цикл переваг (парадокс Кондорсе).</strong> Коли переваги «ходять по колу»: A кращий за B, B — за C, але C — за A. Тоді очевидного найкращого немає.</p>
+                <p><strong>Переможець за Кондорсе.</strong> Кандидат, який перемагає <strong>всіх</strong> інших у прямому порівнянні. Якщо він є — він і переможець; якщо ні (через цикли) — порядок визначає метод Шульце.</p>
+                <p><strong>Метод Шульце.</strong> Ставить одного кандидата вище за іншого, якщо його найсильніший шлях до того <strong>не слабший</strong> за зворотний. За однакової сили шляхів вирішують схвалення (§4.1.3).</p>
+            </div>
+        </details>
+        
+
+        
+        <div class="mt-4">
+            <h3 class="font-semibold text-slate-700 mb-2">Порівняння кожного з кожним</h3>
+            <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+                <table class="text-sm">
+                    <thead>
+                        <tr class="text-slate-500">
+                            <th class="px-3 py-2 text-left font-semibold">Кандидат</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат E">1</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат A">2</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат C">3</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат B">4</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат D">5</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">1</span>&nbsp;Кандидат E</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                23 : 22
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                21 : 24
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                27 : 18
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                31 : 14
+                            </td>
+                            
+                        </tr>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">2</span>&nbsp;Кандидат A</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                22 : 23
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                26 : 19
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                20 : 25
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                30 : 15
+                            </td>
+                            
+                        </tr>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">3</span>&nbsp;Кандидат C</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                24 : 21
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                19 : 26
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                29 : 16
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                17 : 28
+                            </td>
+                            
+                        </tr>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">4</span>&nbsp;Кандидат B</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                18 : 27
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                25 : 20
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                16 : 29
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                33 : 12
+                            </td>
+                            
+                        </tr>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">5</span>&nbsp;Кандидат D</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                14 : 31
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                15 : 30
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                28 : 17
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                12 : 33
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs text-slate-400 mt-1">
+                У клітинці — скільки бюлетенів надали перевагу кандидату <em>рядка</em> над кандидатом
+                <em>стовпця</em> (перемоги — зелені, нічиї — жовті).
+            </p>
+        </div>
+        
+
+        
+        <div class="mt-4">
+            <h3 class="font-semibold text-slate-700 mb-2">Сила найсильніших шляхів переваги</h3>
+            <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+                <table class="text-sm">
+                    <thead>
+                        <tr class="text-slate-500">
+                            <th class="px-3 py-2 text-left font-semibold">Кандидат</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат E">1</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат A">2</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат C">3</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат B">4</th>
+                            
+                            <th class="px-3 py-2 font-semibold text-center" title="Кандидат D">5</th>
+                            
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">1</span>&nbsp;Кандидат E</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                25
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                28
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                28
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                31
+                            </td>
+                            
+                        </tr>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">2</span>&nbsp;Кандидат A</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                24
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                28
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                28
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                30
+                            </td>
+                            
+                        </tr>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">3</span>&nbsp;Кандидат C</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                24
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                25
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                29
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                29
+                            </td>
+                            
+                        </tr>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">4</span>&nbsp;Кандидат B</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                24
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                25
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                28
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-green-100 text-green-800
+                                ">
+                                33
+                            </td>
+                            
+                        </tr>
+                        
+                        <tr class="border-t border-slate-100">
+                            <td class="px-3 py-2 whitespace-nowrap"><span class="text-slate-400">5</span>&nbsp;Кандидат D</td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                24
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                25
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                28
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                text-slate-500">
+                                28
+                            </td>
+                            
+                            <td class="px-3 py-2 text-center tabular-nums
+                                bg-slate-100 text-slate-300
+                                ">
+                                —
+                            </td>
+                            
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-xs text-slate-400 mt-1">
+                Число — сила найсильнішого ланцюжка перемог від кандидата <em>рядка</em> до кандидата
+                <em>стовпця</em> (це найслабша ланка в ланцюжку). Зелене — там, де шлях «туди» сильніший за «назад».
+            </p>
+        </div>
+        
+
+        
+        <div class="mt-4">
+            <h3 class="font-semibold text-slate-700 mb-2">Чому саме такі місця</h3>
+            <p class="text-sm text-slate-600 mb-3">Переможця за Кондорсе немає (жоден кандидат не перемагає всіх напряму) — порядок визначає метод Шульце за силою шляхів переваги.</p>
+            <div class="space-y-4">
+                
+                <div class="rounded-xl border bg-white p-5 border-blue-200">
+                    <h4 class="font-semibold text-slate-800">
+                        1 місце — «Кандидат E» <span class="text-brand-light">(переможець)</span>
+                    </h4>
+                    <p class="text-sm text-slate-600 mb-3">«Кандидат E» — переможець: вище за Кандидат A, Кандидат C, Кандидат B, Кандидат D.</p>
+                    <div class="space-y-2">
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат E»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат A»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">23 : 22</span>
+                                    («Кандидат E» виграє напряму)</li>
+                                <li>Шлях «Кандидат E» → «Кандидат A»: Кандидат E → Кандидат D → Кандидат C → Кандидат B → Кандидат A — сила <span class="tabular-nums">25</span></li>
+                                <li>Шлях «Кандидат A» → «Кандидат E»: Кандидат A → Кандидат D → Кандидат C → Кандидат E — сила <span class="tabular-nums">24</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат E»→«Кандидат A» (25) сильніший за зворотний (24) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат E»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат C»
+                                <span class="text-amber-700">(за шляхами, не напряму)</span>
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">21 : 24</span>
+                                    («Кандидат E» програє напряму)</li>
+                                <li>Шлях «Кандидат E» → «Кандидат C»: Кандидат E → Кандидат D → Кандидат C — сила <span class="tabular-nums">28</span></li>
+                                <li>Шлях «Кандидат C» → «Кандидат E»: Кандидат C → Кандидат E — сила <span class="tabular-nums">24</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат E»→«Кандидат C» (28) сильніший за зворотний (24) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат E»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат B»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">27 : 18</span>
+                                    («Кандидат E» виграє напряму)</li>
+                                <li>Шлях «Кандидат E» → «Кандидат B»: Кандидат E → Кандидат D → Кандидат C → Кандидат B — сила <span class="tabular-nums">28</span></li>
+                                <li>Шлях «Кандидат B» → «Кандидат E»: Кандидат B → Кандидат D → Кандидат C → Кандидат E — сила <span class="tabular-nums">24</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат E»→«Кандидат B» (28) сильніший за зворотний (24) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат E»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат D»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">31 : 14</span>
+                                    («Кандидат E» виграє напряму)</li>
+                                <li>Шлях «Кандидат E» → «Кандидат D»: Кандидат E → Кандидат D — сила <span class="tabular-nums">31</span></li>
+                                <li>Шлях «Кандидат D» → «Кандидат E»: Кандидат D → Кандидат C → Кандидат E — сила <span class="tabular-nums">24</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат E»→«Кандидат D» (31) сильніший за зворотний (24) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div class="rounded-xl border bg-white p-5 border-slate-200">
+                    <h4 class="font-semibold text-slate-800">
+                        2 місце — «Кандидат A»
+                    </h4>
+                    <p class="text-sm text-slate-600 mb-3">«Кандидат A» — на 2 місці: поступається Кандидат E; вище за Кандидат C, Кандидат B, Кандидат D.</p>
+                    <div class="space-y-2">
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат A»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат E»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">22 : 23</span>
+                                    («Кандидат A» програє напряму)</li>
+                                <li>Шлях «Кандидат A» → «Кандидат E»: Кандидат A → Кандидат D → Кандидат C → Кандидат E — сила <span class="tabular-nums">24</span></li>
+                                <li>Шлях «Кандидат E» → «Кандидат A»: Кандидат E → Кандидат D → Кандидат C → Кандидат B → Кандидат A — сила <span class="tabular-nums">25</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат E»→«Кандидат A» (25) сильніший за прямий (24) → «Кандидат A» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат A»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат C»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">26 : 19</span>
+                                    («Кандидат A» виграє напряму)</li>
+                                <li>Шлях «Кандидат A» → «Кандидат C»: Кандидат A → Кандидат D → Кандидат C — сила <span class="tabular-nums">28</span></li>
+                                <li>Шлях «Кандидат C» → «Кандидат A»: Кандидат C → Кандидат B → Кандидат A — сила <span class="tabular-nums">25</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат A»→«Кандидат C» (28) сильніший за зворотний (25) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат A»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат B»
+                                <span class="text-amber-700">(за шляхами, не напряму)</span>
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">20 : 25</span>
+                                    («Кандидат A» програє напряму)</li>
+                                <li>Шлях «Кандидат A» → «Кандидат B»: Кандидат A → Кандидат D → Кандидат C → Кандидат B — сила <span class="tabular-nums">28</span></li>
+                                <li>Шлях «Кандидат B» → «Кандидат A»: Кандидат B → Кандидат A — сила <span class="tabular-nums">25</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат A»→«Кандидат B» (28) сильніший за зворотний (25) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат A»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат D»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">30 : 15</span>
+                                    («Кандидат A» виграє напряму)</li>
+                                <li>Шлях «Кандидат A» → «Кандидат D»: Кандидат A → Кандидат D — сила <span class="tabular-nums">30</span></li>
+                                <li>Шлях «Кандидат D» → «Кандидат A»: Кандидат D → Кандидат C → Кандидат B → Кандидат A — сила <span class="tabular-nums">25</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат A»→«Кандидат D» (30) сильніший за зворотний (25) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div class="rounded-xl border bg-white p-5 border-slate-200">
+                    <h4 class="font-semibold text-slate-800">
+                        3 місце — «Кандидат C»
+                    </h4>
+                    <p class="text-sm text-slate-600 mb-3">«Кандидат C» — на 3 місці: поступається Кандидат E, Кандидат A; вище за Кандидат B, Кандидат D.</p>
+                    <div class="space-y-2">
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат C»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат E»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">24 : 21</span>
+                                    («Кандидат C» виграє напряму)</li>
+                                <li>Шлях «Кандидат C» → «Кандидат E»: Кандидат C → Кандидат E — сила <span class="tabular-nums">24</span></li>
+                                <li>Шлях «Кандидат E» → «Кандидат C»: Кандидат E → Кандидат D → Кандидат C — сила <span class="tabular-nums">28</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат E»→«Кандидат C» (28) сильніший за прямий (24) → «Кандидат C» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат C»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат A»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">19 : 26</span>
+                                    («Кандидат C» програє напряму)</li>
+                                <li>Шлях «Кандидат C» → «Кандидат A»: Кандидат C → Кандидат B → Кандидат A — сила <span class="tabular-nums">25</span></li>
+                                <li>Шлях «Кандидат A» → «Кандидат C»: Кандидат A → Кандидат D → Кандидат C — сила <span class="tabular-nums">28</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат A»→«Кандидат C» (28) сильніший за прямий (25) → «Кандидат C» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат C»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат B»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">29 : 16</span>
+                                    («Кандидат C» виграє напряму)</li>
+                                <li>Шлях «Кандидат C» → «Кандидат B»: Кандидат C → Кандидат B — сила <span class="tabular-nums">29</span></li>
+                                <li>Шлях «Кандидат B» → «Кандидат C»: Кандидат B → Кандидат D → Кандидат C — сила <span class="tabular-nums">28</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат C»→«Кандидат B» (29) сильніший за зворотний (28) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат C»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат D»
+                                <span class="text-amber-700">(за шляхами, не напряму)</span>
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">17 : 28</span>
+                                    («Кандидат C» програє напряму)</li>
+                                <li>Шлях «Кандидат C» → «Кандидат D»: Кандидат C → Кандидат B → Кандидат D — сила <span class="tabular-nums">29</span></li>
+                                <li>Шлях «Кандидат D» → «Кандидат C»: Кандидат D → Кандидат C — сила <span class="tabular-nums">28</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат C»→«Кандидат D» (29) сильніший за зворотний (28) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div class="rounded-xl border bg-white p-5 border-slate-200">
+                    <h4 class="font-semibold text-slate-800">
+                        4 місце — «Кандидат B»
+                    </h4>
+                    <p class="text-sm text-slate-600 mb-3">«Кандидат B» — на 4 місці: поступається Кандидат E, Кандидат A, Кандидат C; вище за Кандидат D.</p>
+                    <div class="space-y-2">
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат B»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат E»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">18 : 27</span>
+                                    («Кандидат B» програє напряму)</li>
+                                <li>Шлях «Кандидат B» → «Кандидат E»: Кандидат B → Кандидат D → Кандидат C → Кандидат E — сила <span class="tabular-nums">24</span></li>
+                                <li>Шлях «Кандидат E» → «Кандидат B»: Кандидат E → Кандидат D → Кандидат C → Кандидат B — сила <span class="tabular-nums">28</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат E»→«Кандидат B» (28) сильніший за прямий (24) → «Кандидат B» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат B»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат A»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">25 : 20</span>
+                                    («Кандидат B» виграє напряму)</li>
+                                <li>Шлях «Кандидат B» → «Кандидат A»: Кандидат B → Кандидат A — сила <span class="tabular-nums">25</span></li>
+                                <li>Шлях «Кандидат A» → «Кандидат B»: Кандидат A → Кандидат D → Кандидат C → Кандидат B — сила <span class="tabular-nums">28</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат A»→«Кандидат B» (28) сильніший за прямий (25) → «Кандидат B» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат B»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат C»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">16 : 29</span>
+                                    («Кандидат B» програє напряму)</li>
+                                <li>Шлях «Кандидат B» → «Кандидат C»: Кандидат B → Кандидат D → Кандидат C — сила <span class="tabular-nums">28</span></li>
+                                <li>Шлях «Кандидат C» → «Кандидат B»: Кандидат C → Кандидат B — сила <span class="tabular-nums">29</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат C»→«Кандидат B» (29) сильніший за прямий (28) → «Кандидат B» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат B»
+                                <span class="text-green-700">вище за</span>
+                                
+                                «Кандидат D»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">33 : 12</span>
+                                    («Кандидат B» виграє напряму)</li>
+                                <li>Шлях «Кандидат B» → «Кандидат D»: Кандидат B → Кандидат D — сила <span class="tabular-nums">33</span></li>
+                                <li>Шлях «Кандидат D» → «Кандидат B»: Кандидат D → Кандидат C → Кандидат B — сила <span class="tabular-nums">28</span></li>
+                                <li class="text-slate-700">
+                                    Шлях «Кандидат B»→«Кандидат D» (33) сильніший за зворотний (28) → вище.
+                                    
+                                </li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div class="rounded-xl border bg-white p-5 border-slate-200">
+                    <h4 class="font-semibold text-slate-800">
+                        5 місце — «Кандидат D»
+                    </h4>
+                    <p class="text-sm text-slate-600 mb-3">«Кандидат D» — на 5 місці: поступається Кандидат E, Кандидат A, Кандидат C, Кандидат B.</p>
+                    <div class="space-y-2">
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат D»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат E»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">14 : 31</span>
+                                    («Кандидат D» програє напряму)</li>
+                                <li>Шлях «Кандидат D» → «Кандидат E»: Кандидат D → Кандидат C → Кандидат E — сила <span class="tabular-nums">24</span></li>
+                                <li>Шлях «Кандидат E» → «Кандидат D»: Кандидат E → Кандидат D — сила <span class="tabular-nums">31</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат E»→«Кандидат D» (31) сильніший за прямий (24) → «Кандидат D» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат D»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат A»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">15 : 30</span>
+                                    («Кандидат D» програє напряму)</li>
+                                <li>Шлях «Кандидат D» → «Кандидат A»: Кандидат D → Кандидат C → Кандидат B → Кандидат A — сила <span class="tabular-nums">25</span></li>
+                                <li>Шлях «Кандидат A» → «Кандидат D»: Кандидат A → Кандидат D — сила <span class="tabular-nums">30</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат A»→«Кандидат D» (30) сильніший за прямий (25) → «Кандидат D» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат D»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат C»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">28 : 17</span>
+                                    («Кандидат D» виграє напряму)</li>
+                                <li>Шлях «Кандидат D» → «Кандидат C»: Кандидат D → Кандидат C — сила <span class="tabular-nums">28</span></li>
+                                <li>Шлях «Кандидат C» → «Кандидат D»: Кандидат C → Кандидат B → Кандидат D — сила <span class="tabular-nums">29</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат C»→«Кандидат D» (29) сильніший за прямий (28) → «Кандидат D» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="rounded-lg border p-2.5 text-sm border-slate-200">
+                            <div class="font-medium mb-0.5">
+                                «Кандидат D»
+                                <span class="text-red-600">нижче за</span>
+                                
+                                «Кандидат B»
+                                
+                            </div>
+                            <ul class="space-y-0.5 text-slate-600">
+                                <li>Пряме порівняння: <span class="tabular-nums">12 : 33</span>
+                                    («Кандидат D» програє напряму)</li>
+                                <li>Шлях «Кандидат D» → «Кандидат B»: Кандидат D → Кандидат C → Кандидат B — сила <span class="tabular-nums">28</span></li>
+                                <li>Шлях «Кандидат B» → «Кандидат D»: Кандидат B → Кандидат D — сила <span class="tabular-nums">33</span></li>
+                                <li class="text-slate-700">
+                                    Зворотний шлях «Кандидат B»→«Кандидат D» (33) сильніший за прямий (28) → «Кандидат D» нижче.
+                                </li>
+                            </ul>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        
+
+        
+        <div class="mt-4 rounded-xl border border-yellow-200 bg-yellow-50 p-5">
+            <h3 class="font-semibold text-yellow-800 mb-1">Цикли переваг (парадокс Кондорсе)</h3>
+            <p class="text-sm text-yellow-800 mb-2">
+                Знайдено циклічні переваги (A перемагає B, B перемагає C, а C перемагає A). Однозначного
+                «найкращого» немає, тож метод Шульце впорядковує кандидатів за силою найсильніших шляхів
+                переваги — деталі в поясненні вище.
+            </p>
+            <ul class="list-disc list-inside text-sm text-yellow-900">
+                <li>Кандидат A → Кандидат C → Кандидат B → Кандидат A</li><li>Кандидат A → Кандидат C → Кандидат E → Кандидат A</li><li>Кандидат B → Кандидат D → Кандидат C → Кандидат B</li><li>Кандидат C → Кандидат E → Кандидат D → Кандидат C</li>
+            </ul>
+        </div>
+        
+        
+
+        
+
+        
+        <div class="mt-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <h3 class="font-semibold text-slate-700">Бюлетені (знеособлено)</h3>
+                <a href="https://icpc.in.ua/2026/voting/2/vote/4/votes.csv"
+                   class="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50">
+                    ↓ Завантажити голоси
+                </a>
+            </div>
+            <div class="overflow-x-auto bg-white rounded-xl border border-slate-200">
+                <table class="min-w-full text-xs">
+                    <thead class="bg-slate-100 text-slate-600 text-left"><tr><th class="px-4 py-2 font-semibold">Хеш квитанції</th><th class="px-4 py-2 font-semibold">Голос</th></tr></thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <tr><td class="px-4 py-2 font-mono text-slate-500 break-all">0c908e3a0c9e0d8377a71b69bee565a0eb182eb719674aa58c8c61df49bbe998</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">105a764dc371837ada4faad2c804d74a787486d587b0a0fe4cbe6c8f3fc2e558</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">1514a8850dd92e76d9d6b7db525492568be38146dd0e78adfed1344fdaa27618</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">18220f9521dd8fa85564815c5a07e1ec972ac9f2a00409cff9633c63d159bdd1</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">1a9b689233f57e853487add1f528b7636ac03370763e415fd00ec20922c48774</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">2559301d402f38d8277061d37759f4eca4f79e3ff479376e8e4a6fd03ade1753</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">260339f4cab4e481e67000f0714ba6f3d365e98316668c2b19d4a9f135762f2b</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">3b8799f52dd02ba3539e1869b0438cc687ea4dc73b6846fc7b188af2e026971c</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">3cf16abf65c44b4230e71e5d12bccf008c087b626deb4031c6a9065672ab7e37</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">4467e8d5db795c5a1e6fc44dcdbb9db1540b9af475bbf142053187572547ee38</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">4eaad3141513ff6fee90f6c17c514fc68e8bffcc16037026f70c9b88da58bb97</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">50a1a0c9d66a1cbe4bb27fbafee723ae48581afd8cf379c93766962fff3be8af</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">5619a03c763c9c4a51dd438e501e40f6a02881d7158141c836cdd5fa3357b4dc</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">58467955a3b2be235bc1066dfb5703e02c0d7791532b963e45ae6e038c3d97be</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">663e0a239e23bea01c75d1b9ed7a16ed2578851ead99b7eb3add87a7a917e22b</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">67fc0896fe724e07dbf2ca5d25d5e918804ef44fb4b7d7e0f78b0f1bfa145dfb</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">686459f37a4c3ab971ae514d85f1372d3aec8f162f818aa5a20c9dc3157264c8</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">6c76a18b90138758c75dd41c1db05ed2bb3c8e4f65c9ee0dab3cafaad16f5519</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">7356d8dabf5890c0b8933aaa5720cd7ed2ae5f561b41c11718f5830c22e67145</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">7748e078d9bf08973510b77f94440983567b27525e9527bb5d09715d7ba179e4</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">80130b85bf69bcb731b80b4913ed256d32e96f0f49a39c493bec241e0b8cfcc1</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">8277c9194c8234b62e0a48ab777d5c98e856a511b5b8b45b9a24e9b0bdcb66b5</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">854ee6a5635aaec031c9bf50e773890749db3fb6fa5a1936e5e6a0cff321b3be</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">85b211bbd6dcebe1afc71362c3b476a08ecbda93c0c1ec8ef43fc2c1645189c6</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">87148f08571319e254c7bb234b6ba7f8934eb8528a9621790ba8a882afad518b</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">9bd670225689cdb9d2702621632d4928ff5f81f34af1989f67eea95e8c1a1db8</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">a578feee836db862df7bc17023ca2d7b35f3f12b912a4e37a03da3b654dad25c</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">a706ec820b5d5a9bba84ad86fc0288ef8017db678b77d18d0d0eaf74b41c211d</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">ac020df5b98db6bceb5a8774bce6c9a8798f4ecd00f8c4be13ea5052557aa41c</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">aedcbd7acad46e514c049fac2fcda4873800c3dff3b463ed8798e652a1058476</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">aeea588fa282c97a27416feb493048cb43f910867746a6fcad7a70861a6e25a7</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">b23e6bd72daeef42159296c2cf7d18a1777f77ae138bbc5e300bd1d821048a7c</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">b25ac532afa47b0c317e174e791e32bbd7a6d645044cb759e9aa3bf455eb5db9</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">b8d78008fb6ce934556fd489f4bf62bbe29ba8d93483c0fd5762ac7965b4c38d</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">b9a50d686e433b0b1168e05379497a4442bbf04743d33923f62eb62dbadccef0</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">bb2c42508af824798596eb58342f9b5e9687810b567c5792eee89739d7813478</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">c03b44007b22ad8cd5910b1d1793ec8bcf66f2a11b3549542f21d227c4edfc3c</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">c0f9c0b95c571dca30f23dc83e30f166e2bf94e30dc59007a40b948a2cb3ef81</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">caeb1ed5eebdd5c294cdb3801452d157076353792aba563a3fc39a890a8e9f39</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">d18a3e4d89e8faa75fe55130f22371bf9a9a1189d430fef5ed7726c072e0909d</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">eb555caca3c05d9c8dccd189f7e8a90bb596a89496cecb2fa585748807d68a81</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">ed201fbdca65c005ce96077da01e8465236effd5d14ee93e44f318db235540c9</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">fa0eef08bff05ec9dbfdd05f9722b5494636df406572e8329060c0d671d78c28</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">fa484c095f97e831952028ad2fdcb68781f70429a7051ca8d191aa9ecdab03d8</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат C</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    
+    
+</span>
+</td></tr><tr><td class="px-4 py-2 font-mono text-slate-500 break-all">fba43f4491763eb4ec452981dcb39dacb621eb467e8d87122fd4bd2eab1bcc55</td><td class="px-4 py-2">
+<span class="inline-flex flex-wrap items-center gap-1">
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат E</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-green-200 bg-green-50 text-green-700">Кандидат B</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат A</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат D</span>
+    <span class="text-slate-400">›</span>
+    
+    <span class="rounded border px-1.5 py-0.5 whitespace-nowrap border-red-200 bg-red-50 text-red-600">Кандидат C</span>
+    
+    
+</span>
+</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="mt-1 text-xs text-slate-400">
+                Знайдіть свій хеш квитанції у списку, щоб переконатися, що ваш голос враховано без змін.
+                У CSV: хеш, далі ранжування через «;», де «#» — межа схвалення.
+            </p>
+        </div>
+        
+
+    
+</section>
+
+        </div>
+    </main>
+
+    <footer class="bg-slate-100 border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 py-6 text-sm text-slate-500 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <span>&copy; 2026 ICPC Україна</span>
+            <span>International Collegiate Programming Contest</span>
+            <div class="flex items-center gap-4">
+                <a href="https://www.facebook.com/ukricpc" target="_blank" rel="noopener noreferrer"
+                   class="flex items-center gap-1.5 hover:text-brand transition-colors">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073c0 5.995 4.388 10.965 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.008 1.792-4.669 4.533-4.669 1.313 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.93-1.956 1.886v2.265h3.328l-.532 3.47h-2.796v8.385C19.612 23.038 24 18.068 24 12.073z"/>
+                    </svg>
+                    Facebook
+                </a>
+                <a href="https://t.me/ukr_icpc" target="_blank" rel="noopener noreferrer"
+                   class="flex items-center gap-1.5 hover:text-brand transition-colors">
+                    <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.568 8.16c-.18 1.896-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.9-.903-1.056-.692-1.653-1.123-2.678-1.799-1.185-.78-.417-1.209.258-1.909.177-.184 3.247-2.977 3.307-3.23.007-.032.015-.15-.056-.212-.07-.062-.174-.041-.249-.024-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.015 3.333-1.386 4.025-1.627 4.477-1.635.099-.002.321.023.465.14.119.098.152.228.166.331.016.104.033.279.019.417z"/>
+                    </svg>
+                    Telegram
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

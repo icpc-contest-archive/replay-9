@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://2026.bapc.eu/systems/">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>Systems | BAPC 2026</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <meta name="description" content="image credit to: W.I.S.V. &lsquo;Christiaan Huygens&rsquo;
+This page describes current plans for the programming environment which will be available to each BAPC 2026 team.
+Last update: 26 oct 2026
+Documentation / Specification / Reference material
+The following reference materials will be available on the teams’ workstations through the browser:
+
+C reference from cppreference.com
+C&#43;&#43; reference from cppreference.com
+Python 3.11.11 documentation
+Java® Platform, Standard Edition &amp; Java Development Kit Version 21 API Specification
+Kotlin Language Documentation 2.1.20 (As PDF)
+DOMjudge Team Manual (As PDF)
+
+Systems
+thanks to GEHACK
+
+Want to run this environment yourself? See The GEHACK Live Image.">
+    <meta name="generator" content="Hugo 0.165.0">
+    
+    
+    
+      <meta name="robots" content="index, follow">
+    
+    
+
+    <link rel="stylesheet" href="../../_assets/02/02a37ad6c4e155c542d276915a0e3f83f5c7c5fec443350f6e60753f1679b7a7.css" integrity="sha256-AqN61sThVcVC0naRWg4/g/XHxf7EQzUPbmB1PxZ5t6c=" crossorigin="anonymous">
+    
+
+    
+      
+<link rel="shortcut icon" href="../../_assets/b0/b0a0fcef33ee15b316b302070edc3fd0fbf472e305e80ea5e51f8082bf267ee7.webp" type="image/x-icon" />
+
+
+    
+
+    
+
+    
+      <link rel="canonical" href="25eb5576081dc260.html">
+    
+
+    
+    
+    <meta property="og:url" content="/systems/">
+	<meta property="og:site_name" content="BAPC 2026">
+	<meta property="og:title" content="Systems">
+	<meta property="og:description" content="image credit to: W.I.S.V. ‘Christiaan Huygens’ This page describes current plans for the programming environment which will be available to each BAPC 2026 team.
+Last update: 26 oct 2026
+Documentation / Specification / Reference material The following reference materials will be available on the teams’ workstations through the browser:
+C reference from cppreference.com C&#43;&#43; reference from cppreference.com Python 3.11.11 documentation Java® Platform, Standard Edition &amp; Java Development Kit Version 21 API Specification Kotlin Language Documentation 2.1.20 (As PDF) DOMjudge Team Manual (As PDF) Systems thanks to GEHACK Want to run this environment yourself? See The GEHACK Live Image.">
+	<meta property="og:locale" content="en_us">
+	<meta property="og:type" content="article">
+
+	<meta itemprop="name" content="Systems">
+	<meta itemprop="description" content="image credit to: W.I.S.V. ‘Christiaan Huygens’ This page describes current plans for the programming environment which will be available to each BAPC 2026 team.
+Last update: 26 oct 2026
+Documentation / Specification / Reference material The following reference materials will be available on the teams’ workstations through the browser:
+C reference from cppreference.com C&#43;&#43; reference from cppreference.com Python 3.11.11 documentation Java® Platform, Standard Edition &amp; Java Development Kit Version 21 API Specification Kotlin Language Documentation 2.1.20 (As PDF) DOMjudge Team Manual (As PDF) Systems thanks to GEHACK Want to run this environment yourself? See The GEHACK Live Image.">
+	<meta itemprop="wordCount" content="873">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Systems">
+	<meta name="twitter:description" content="image credit to: W.I.S.V. ‘Christiaan Huygens’ This page describes current plans for the programming environment which will be available to each BAPC 2026 team.
+Last update: 26 oct 2026
+Documentation / Specification / Reference material The following reference materials will be available on the teams’ workstations through the browser:
+C reference from cppreference.com C&#43;&#43; reference from cppreference.com Python 3.11.11 documentation Java® Platform, Standard Edition &amp; Java Development Kit Version 21 API Specification Kotlin Language Documentation 2.1.20 (As PDF) DOMjudge Team Manual (As PDF) Systems thanks to GEHACK Want to run this environment yourself? See The GEHACK Live Image.">
+
+      
+      
+    
+	
+  </head><body class="ma0 avenir bg-near-white production is-page is-page page-systems">
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://2026.bapc.eu/systems/">https://2026.bapc.eu/systems/</a> (live crawl 2026-12-08; website copy, 28 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/bapc-prelims-2026.html">bapc-prelims-2026</a> &middot; <a href="https://web.archive.org/web/*/https://2026.bapc.eu/systems/">wayback</a> &middot; <a href="https://2026.bapc.eu/systems/">live</a></div>
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <header class="cover bg-center" style="background-image: url('https://2026.bapc.eu/images/background.webp');">
+    <div class="bg-black-60">
+      <nav class="pv3 ph3 ph4-ns" role="navigation">
+  <div class="flex-l center items-center justify-between">
+    <a href="351578722dc84b61.html" class="f3 fw2 hover-white white-90 dib no-underline">
+      
+        <img src="../../_assets/b0/b0a0fcef33ee15b316b302070edc3fd0fbf472e305e80ea5e51f8082bf267ee7.webp" class="w100 mw5-ns" alt="BAPC 2026" />
+      
+    </a>
+    <div class="flex-l items-center">
+      
+<h4></h4>
+<ul class="pl0 mr3">
+    
+    <li class="list f5 f4-ns fw4 dib pr3">
+        <a class="hover-white white-90 no-underline" href="03ad67e500e3ab24.html">nl</a>
+    </li>
+    
+    <li class="list f5 f4-ns fw4 dib pr3">
+        <a class="hover-white white-90 no-underline" href="e9675ddf7a372257.html">fr</a>
+    </li>
+    
+</ul>
+
+
+      
+        <ul class="pl0 mr3">
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="74463d5221b0f0d1.html" title="Contest page">
+              Contest
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="bc489d4628603cea.html" title="Schedule page">
+              Schedule
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="b7af6fa2aea2949e.html" title="Location page">
+              Location
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="a4fb8f084e27c070.html" title="Registration page">
+              Registration
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="0696f2464ebb8c90.html" title="Rules page">
+              Rules
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="eefbec248d18c2f4.html" title="Contact page">
+              Contact
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="25eb5576081dc260.html" title="Systems page">
+              Systems
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="781d22bdcbfd4170.html" title="Teams page">
+              Teams
+            </a>
+          </li>
+          
+          <li class="list f5 f4-ns fw4 dib pr3">
+            <a class="hover-white white-90 no-underline" href="https://jury.bapc.eu/advice/" title="Jury Advice ⬀ page">
+              Jury Advice ⬀
+            </a>
+          </li>
+          
+        </ul>
+      
+      <div class="ananke-socials"></div>
+
+    </div>
+  </div>
+</nav>
+
+      <div class="tc-l pv6 ph3 ph4-ns">
+        
+          <div class="f2 f1-l fw2 white-90 mb0 lh-title">Systems</div>
+          
+        
+      </div>
+    </div>
+  </header>
+
+<main class="pb7" role="main">
+  <div class="flex-l mt2 mw8 center">
+    <article class="page-systems center cf pv5 ph3 ph4-ns mw7">
+      <header>
+        <h1 class="f1">
+          Systems
+        </h1>
+      </header>
+      <div class="nested-copy-line-height lh-copy f4 nested-links mid-gray"><h6 id="image-credit-to-wisv">image credit to: <a href="https://photos.ch.tudelft.nl/v2wkas-benelux-algorithm-programming-contest">W.I.S.V. &lsquo;Christiaan Huygens&rsquo;</a></h6>
+<p>This page describes current plans for the programming environment which will be available to each BAPC 2026 team.</p>
+<p>Last update: 26 oct 2026</p>
+<h2 id="documentation--specification--reference-material">Documentation / Specification / Reference material</h2>
+<p>The following reference materials will be available on the teams’ workstations through the browser:</p>
+<ul>
+<li><a href="https://en.cppreference.com/c">C reference from cppreference.com</a></li>
+<li><a href="https://en.cppreference.com/cpp">C++ reference from cppreference.com</a></li>
+<li><a href="https://docs.python.org/release/3.11.11/">Python 3.11.11 documentation</a></li>
+<li><a href="https://docs.oracle.com/en/java/javase/21/docs/api/">Java® Platform, Standard Edition &amp; Java Development Kit Version 21 API Specification</a></li>
+<li><a href="https://raw.githubusercontent.com/JetBrains/kotlin-web-site/e3ec93b63240397ae404e9c492b7dadaf2e67625/assets/kotlin-reference.pdf">Kotlin Language Documentation 2.1.20 (As PDF)</a></li>
+<li><a href="https://www.domjudge.org/docs/manual/9.0/team.html">DOMjudge Team Manual (As PDF)</a></li>
+</ul>
+<h2 id="systems">Systems</h2>
+<h6 id="thanks-to-gehack">thanks to <a href="https://os.gehack.nl">GEHACK</a></h6>
+<blockquote>
+<p>Want to run this environment yourself? See <a href="https://os.gehack.nl/build.html">The GEHACK Live Image</a>.</p>
+</blockquote>
+<h3 id="desktop">Desktop</h3>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Operating system</td>
+					<td>NixOS 26.05</td>
+			</tr>
+			<tr>
+					<td>Desktop</td>
+					<td>GNOME (Wayland)</td>
+			</tr>
+			<tr>
+					<td>Browser</td>
+					<td>Firefox</td>
+			</tr>
+			<tr>
+					<td>Keyboard layouts</td>
+					<td>US and NL (switch from the GNOME top bar)</td>
+			</tr>
+			<tr>
+					<td>Shell</td>
+					<td>Bash by default; Zsh is installed too (with autosuggestions and syntax highlighting)</td>
+			</tr>
+			<tr>
+					<td>Trackpad</td>
+					<td>Press Super+T (or the laptop’s touchpad key), or run Toggle Trackpad, to switch it off while typing and back on</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="languages--compilers">Languages &amp; compilers</h3>
+<table>
+	<thead>
+			<tr>
+					<th><strong>Language</strong></th>
+					<th><strong>Toolchain</strong></th>
+					<th><strong>Notes</strong></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>C</td>
+					<td>GCC</td>
+					<td><code>gnu17</code> standard; <code>gdb</code> and <code>cmake</code> included</td>
+			</tr>
+			<tr>
+					<td>C++</td>
+					<td>GCC (g++)</td>
+					<td><code>gnu++20</code> standard; <code>gdb</code> and <code>cmake</code> included</td>
+			</tr>
+			<tr>
+					<td>Python</td>
+					<td>CPython 3 &amp; PyPy 3</td>
+					<td>Both interpreters installed; PyPy for speed</td>
+			</tr>
+			<tr>
+					<td>Java</td>
+					<td>JDK 21</td>
+					<td><code>JAVA_HOME</code> preset</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="compile-helpers">Compile helpers</h3>
+<p>Pre-configured wrappers that build with contest-appropriate flags so you don’t have to remember them. Each takes the source basename.</p>
+<table>
+	<thead>
+			<tr>
+					<th><strong>Command</strong></th>
+					<th><strong>Runs</strong></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><code>mygcc sol</code></td>
+					<td>gcc <code>-std=gnu17 -Wall -O2 -static</code> → <code>sol.c</code> to <code>sol</code></td>
+			</tr>
+			<tr>
+					<td><code>mygpp sol</code></td>
+					<td>g++ <code>-std=gnu++20 -Wall -O2 -static</code> → <code>sol.cpp</code> to <code>sol</code></td>
+			</tr>
+			<tr>
+					<td><code>mypython sol.py</code></td>
+					<td>PyPy 3 interpreter</td>
+			</tr>
+			<tr>
+					<td><code>myjavac Sol.java</code></td>
+					<td>javac (JDK 21, UTF-8)</td>
+			</tr>
+			<tr>
+					<td><code>mykotlinc Sol.kt</code></td>
+					<td>kotlinc (JDK 21) → JVM classes in the current dir</td>
+			</tr>
+	</tbody>
+</table>
+<div class="code-block">
+    <button class="code-copy" type="button" hidden aria-label="Copy code to clipboard">
+      <span class="code-copy-label" aria-hidden="true">Copy</span>
+    </button>
+    <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ mygpp solution      <span style="color:#75715e"># compiles solution.cpp → ./solution</span>
+</span></span><span style="display:flex;"><span>$ ./solution &lt; in     <span style="color:#75715e"># run it</span></span></span></code></pre></div>
+  </div><h3 id="editors--ides">Editors &amp; IDEs</h3>
+<p>Pick whatever you’re fastest in — all are installed.</p>
+<ul>
+<li><strong>VS Code</strong> — with C/C++ (plus CMake Tools), Python and Java extensions; build &amp; debug tasks pre-wired for C/C++ (g++ -std=c++23 / gcc -std=c17, gdb). AI/Copilot features, the welcome page and update prompts are switched off. The Vim extension is installed but off by default: <strong>run Vim: Toggle Vim Mode</strong> from the Command Palette (Ctrl+Shift+P) to turn it on.</li>
+<li><strong>Neovim</strong> — language servers, treesitter highlighting and a file tree (see below).</li>
+<li><strong>Vim, Emacs, nano, gedit, Geany</strong></li>
+<li><strong>JetBrains</strong> — PyCharm (Python), IntelliJ IDEA (Java &amp; Kotlin), CLion (C/C++)</li>
+<li><strong>Eclipse</strong> and <strong>NetBeans</strong> (Java)</li>
+<li><strong>Code::Blocks</strong> (C/C++)</li>
+</ul>
+<h3 id="editor-plugins">Editor plugins</h3>
+<p>These are the only plugins installed. You can’t install or update extensions during the contest.</p>
+<h4 id="vs-code-extensions">VS Code Extensions</h4>
+<table>
+	<thead>
+			<tr>
+					<th>Extension</th>
+					<th>ID</th>
+					<th>For</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>C/C++</td>
+					<td><code>ms-vscode.cpptools</code></td>
+					<td>C and C++: IntelliSense and GDB debugging</td>
+			</tr>
+			<tr>
+					<td>CMake Tools</td>
+					<td><code>ms-vscode.cmake-tools</code></td>
+					<td>C and C++: CMake project management</td>
+			</tr>
+			<tr>
+					<td>Python</td>
+					<td><code>ms-python.python</code></td>
+					<td>Python: language support</td>
+			</tr>
+			<tr>
+					<td>Pylance</td>
+					<td><code>ms-python.vscode-pylance</code></td>
+					<td>Python: language server and IntelliSense</td>
+			</tr>
+			<tr>
+					<td>Python Debugger</td>
+					<td><code>ms-python.debugpy</code></td>
+					<td>Python: debugging</td>
+			</tr>
+			<tr>
+					<td>Language Support for Java</td>
+					<td><code>redhat.java</code></td>
+					<td>Java: language support</td>
+			</tr>
+			<tr>
+					<td>Debugger for Java</td>
+					<td><code>vscjava.vscode-java-debug</code></td>
+					<td>Java: debugging</td>
+			</tr>
+			<tr>
+					<td>Test Runner for Java</td>
+					<td><code>vscjava.vscode-java-test</code></td>
+					<td>Java: test execution and debugging</td>
+			</tr>
+			<tr>
+					<td>Vim</td>
+					<td><code>vscodevim.vim</code></td>
+					<td>Off by default; turn on with <strong>Vim: Toggle Vim Mode</strong></td>
+			</tr>
+	</tbody>
+</table>
+<p>There is no Kotlin extension for VS Code; use IntelliJ IDEA or Neovim for Kotlin.</p>
+<h4 id="neovim-plugins">Neovim plugins</h4>
+<table>
+	<thead>
+			<tr>
+					<th><strong>Plugin</strong></th>
+					<th><strong>What it does</strong></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>LSP (<code>nvim-lspconfig</code>)</td>
+					<td>Language servers: <code>clangd</code> (C/C++), <code>pyright</code> (Python), <code>jdtls</code> (Java), <code>kotlin-language-server</code> (Kotlin)</td>
+			</tr>
+			<tr>
+					<td><code>nvim-treesitter</code></td>
+					<td>Syntax highlighting and indentation for C, C++, Python, Java and Kotlin</td>
+			</tr>
+			<tr>
+					<td><code>neo-tree</code></td>
+					<td>File tree</td>
+			</tr>
+			<tr>
+					<td><code>which-key</code></td>
+					<td>Pops up the available key bindings as you type</td>
+			</tr>
+			<tr>
+					<td><code>nvim-web-devicons</code></td>
+					<td>File-type icons</td>
+			</tr>
+	</tbody>
+</table>
+<p>The leader key is <kbd>Space</kbd>. Preset key bindings:</p>
+<table>
+	<thead>
+			<tr>
+					<th><strong>Keys</strong></th>
+					<th><strong>What it does</strong></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td><kbd>Space</kbd> <kbd>e</kbd></td>
+					<td>Toggle the file tree</td>
+			</tr>
+			<tr>
+					<td><kbd>g</kbd> <kbd>d</kbd></td>
+					<td>Go to definition</td>
+			</tr>
+			<tr>
+					<td><kbd>g</kbd> <kbd>r</kbd></td>
+					<td>List references</td>
+			</tr>
+			<tr>
+					<td><kbd>K</kbd></td>
+					<td>Hover documentation</td>
+			</tr>
+			<tr>
+					<td><kbd>Space</kbd> <kbd>r</kbd> <kbd>n</kbd></td>
+					<td>Rename symbol</td>
+			</tr>
+			<tr>
+					<td><kbd>Space</kbd> <kbd>c</kbd> <kbd>a</kbd></td>
+					<td>Code action</td>
+			</tr>
+			<tr>
+					<td><kbd>[</kbd> <kbd>d</kbd> / <kbd>]</kbd> <kbd>d</kbd></td>
+					<td>Previous / next diagnostic</td>
+			</tr>
+	</tbody>
+</table>
+<h4 id="jetbrains-ides">JetBrains IDEs</h4>
+<p>PyCharm, IntelliJ IDEA and CLion come with their standard bundled plugins only. IntelliJ IDEA has JDK 21 preconfigured as the project SDK, so new Java and Kotlin projects build straight away.</p>
+<h3 id="command-line-tools">Command-line tools</h3>
+<p>Debugging, profiling and the usual shell utilities:
+<code>gdb</code> · <code>valgrind</code> · <code>strace</code> · <code>cmake</code> · <code>git</code> · <code>tmux</code> · <code>screen</code> · <code>shellcheck</code> · <code>btop</code> · <code>htop</code> · <code>iotop</code> · <code>wget</code> · <code>curl</code> · <code>zip</code> / <code>unzip</code> / <code>7z</code></p>
+<h3 id="submitting-solutions">Submitting solutions</h3>
+<p>The DOMjudge submit command-line tool is installed and pre-pointed at the contest judge — no URL to configure.</p>
+<div class="code-block">
+    <button class="code-copy" type="button" hidden aria-label="Copy code to clipboard">
+      <span class="code-copy-label" aria-hidden="true">Copy</span>
+    </button>
+    <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ submit solution.cpp        <span style="color:#75715e"># submit for the current problem</span>
+</span></span><span style="display:flex;"><span>$ submit -p A solution.cpp   <span style="color:#75715e"># submit explicitly for problem A</span></span></span></code></pre></div>
+  </div><p>You can also submit from the DOMjudge web interface in Firefox: it is the browser’s homepage and the first bookmark on the toolbar.</p>
+<h3 id="printing">Printing</h3>
+<p>The contest printer, PSGEWIS1, is set up as the default printer. Print from any application with <kbd>Ctrl</kbd>+<kbd>P</kbd>, or from the terminal:</p>
+<div class="code-block">
+    <button class="code-copy" type="button" hidden aria-label="Copy code to clipboard">
+      <span class="code-copy-label" aria-hidden="true">Copy</span>
+    </button>
+    <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>$ lp solution.cpp</span></span></code></pre></div>
+  </div><h3 id="extras">Extras</h3>
+<table>
+	<thead>
+			<tr>
+					<th></th>
+					<th></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>Offline DevDocs</td>
+					<td>Full <a href="https://devdocs.io/">DevDocs</a> mirror at <code>https://docs.gehack.nl</code> (also on the Firefox bookmarks toolbar) — no internet needed</td>
+			</tr>
+			<tr>
+					<td>Games</td>
+					<td>GNOME games (Sudoku, Mines, Mahjongg…), SuperTux, SuperTuxKart, Neverball, plus terminal classics</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="good-to-know">Good to know</h3>
+<ul>
+<li><strong>No internet during the contest.</strong> The machine can reach the judge, the DevDocs mirror and the printer; other machines on the contest network are blocked.</li>
+<li><strong>Firefox is locked down:</strong> extensions cannot be installed and the homepage is fixed to the judge.</li>
+<li><strong>USB devices plugged in after the machine has started are blocked.</strong> Ask a GEHACK volunteer if you need to connect something.</li>
+<li><strong>WiFi and Bluetooth are disabled.</strong></li>
+<li><strong>Your screen and webcam are streamed</strong> to the contest organisation.</li>
+<li><strong>Nix commands are disabled</strong> for the contest account; everything you need is already installed.</li>
+</ul>
+</div>
+    </article>
+  </div>
+</main><footer class="bg-white bottom-0 w-100" role="contentinfo">
+    <div class="flex flex-column justify-around pa3 pb5">
+        <div class="flex justify-between w-100 center sponsor flex-wrap">
+            
+                <div class="flex flex-column center">
+                    <a href="https://www.jetbrains.com/" target="_blank">
+                        <img src="../../_assets/35/35a8069078a8d2d3c02205eda4fe994f114e04461884852fac96a54a83894693.svg" alt="Logo of sponsor Jetbrains" height="60px" style="padding-top: 20px; padding-bottom: 25px;">
+                    </a>
+                    <span style="text-align: center;">Jetbrains</span>
+                    <span style="text-align: center;">Platinum sponsor</span>
+            </div>
+            
+                <div class="flex flex-column center">
+                    <a href="https://www.imc.com/" target="_blank">
+                        <img src="../../_assets/e9/e98d67c65e89b04a88e2bcc2dca2fae0f1a1842203e92a622b3dec7bab4f4426.webp" alt="Logo of sponsor IMC" height="60px" style="padding-top: 20px; padding-bottom: 25px;">
+                    </a>
+                    <span style="text-align: center;">IMC</span>
+                    <span style="text-align: center;">Gold sponsor</span>
+            </div>
+            
+            </div>
+            </div>
+    <div class="flex justify-between bg-red pa3">
+        <a class="f4 fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3" href="351578722dc84b61.html">
+            &copy;  De Leidsche Flesch 2026 
+        </a>
+        <div><div class="ananke-socials"></div>
+</div>
+    </div>
+</footer></body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

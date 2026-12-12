@@ -1,0 +1,877 @@
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<!-- baked by icpc-contest-archive/replay (tools/bake_sites.py) -->
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://sp.urfu.ru/qf/2026/qual/timetable_1_8.html?print">
+<style>#icpc-archive-banner{position:sticky;top:0;z-index:99999;background:#1a2634;color:#dfe7ee;font:13px/1.4 system-ui,sans-serif;padding:6px 12px;border-bottom:2px solid #4a90d9;text-align:left}#icpc-archive-banner a{color:#8fc1f0}</style>
+
+  <meta name="viewport" content="width=768">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+  <title>
+    
+      Расписание
+      &mdash;
+    
+    Четвертьфинал 2026
+  </title>
+  <link rel="stylesheet" type="text/css" href="https://sp.urfu.ru/design/style3.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://sp.urfu.ru/design/favicon3.png">
+</head>
+<body>
+<div id="icpc-archive-banner"><b><a href="https://icpc-contest-archive.github.io/contests/">ICPC contest archive</a></b> &mdash; archived copy of <a href="https://sp.urfu.ru/qf/2026/qual/timetable_1_8.html?print">https://sp.urfu.ru/qf/2026/qual/timetable_1_8.html?print</a> (live crawl 2026-11-16; website copy, 42 pages) &middot; catalogue: <a href="https://icpc-contest-archive.github.io/contests/contest/urals-2026.html">urals-2026</a> &middot; <a href="https://web.archive.org/web/*/https://sp.urfu.ru/qf/2026/qual/timetable_1_8.html?print">wayback</a> &middot; <a href="https://sp.urfu.ru/qf/2026/qual/timetable_1_8.html?print">live</a></div>
+
+  
+  <h1>
+    Уральский региональный чемпионат ICPC 2026
+  </h1>
+  <h2>
+    Расписание
+  </h2>
+  
+
+
+
+<style type="text/css">
+	.site-button {
+		cursor: pointer;
+		margin: 10px;
+	}
+	.site-button:hover, .site-button:focus {
+		color:	#FF8C00;
+	}
+</style>
+<div id="js-available-cities" style="display:inline-block">
+	<h3 style="margin:0"><font color="red">Выберите площадку</font></h4>
+	<table>
+		<tr>
+			<!--td> <div class="site-button" onclick = 'showTimetableOf("ber")'> <h3>Березники (филиал ПНИПУ)</h3></div> </td-->		
+			<!--td> <div class="site-button" onclick = 'showTimetableOf("urfu")'> <h3>Екатеринбург <!--УрФУ ДММиКН (Тургенева, 4)--></h3> </div> </td-->
+			<!--td> <div class="site-button" onclick = 'showTimetableOf("urfurtf")'> <h3>Екатеринбург УрФУ ИРИТ&ndash;РтФ (Мира, 32)</h3> </div> </td-->			
+			<td> <div class="site-button" onclick = 'showTimetableOf("izh")'> <h3>Ижевск <!--(ИжГТУ)--></h3></div> </td>
+			<td> <div class="site-button" onclick = 'showTimetableOf("kurgan")'> <h3>Курган <!--(КГУ)--></h3></div> </td>
+			<td> <div class="site-button" onclick = 'showTimetableOf("osu")'> <h3>Оренбург <!--(ОКЭИ)--></h3></div> </td>
+		</tr> 
+		<tr>
+			<!--td> <div class="site-button" onclick = 'showTimetableOf("magn")'> <h3>Магнитогорск <!--(МГТУ)--></h3> </div> </td-->
+			<td> <div class="site-button" onclick = 'showTimetableOf("nizhvart")'> <h3>Нижневартовск <!--(НВГУ)--></h3> </div> </td>
+			<!--td> <div class="site-button" onclick = 'showTimetableOf("ukhta")'> <h3>Ухта <!--(УГТУ)--></h3> </div> </td-->
+			<!--td> <div class="site-button" onclick = 'showTimetableOf("tagil")'> <h3>Нижний Тагил (НТГСПИ филиал РГППУ)</h3> </div> </td-->
+			<td> <div class="site-button" onclick = 'showTimetableOf("chsu")'> <h3>Челябинск (ЧелГУ)</h3> </div> </td>
+			<td> <div class="site-button" onclick = 'showTimetableOf("susu")'> <h3>Челябинск (ЮУрГУ)</h3> </div> </td>
+			
+		</tr> 
+		<tr>
+			
+			<td> <div class="site-button" onclick = 'showTimetableOf("hse")'> <h3>Пермь (ВШЭ)</h3> </div> </td>
+			<td> <div class="site-button" onclick = 'showTimetableOf("perm")'> <h3>Пермь (ПГНИУ)</h3> </div> </td>
+			<td> <div class="site-button" onclick = 'showTimetableOf("permpu")'> <h3>Пермь (ПНИПУ)</h3> </div> </td>
+			
+			<td> <div class="site-button" onclick = 'showTimetableOf("surgu")'> <h3>Сургут <!--(СурГУ)--></h3></div> </td>
+		</tr> 
+		<tr>
+                        <!--td> <div class="site-button" onclick = 'showTimetableOf("ster")'> <h3>Стерлитамак</h3> </div> </td-->
+			<td> <div class="site-button" onclick = 'showTimetableOf("sykt")'> <h3>Сыктывкар <!--(СГУ)--></h3> </div> </td>
+			<!--td> <div class="site-button" onclick = 'showTimetableOf("tsu")'> <h3>Тюмень (ТюмГУ)</h3> </div> </td-->
+			<td> <div class="site-button" onclick = 'showTimetableOf("sogu")'> <h3>Тюмень <!--(ТИУ)--></h3></div> </td>
+			<td> <div class="site-button" onclick = 'showTimetableOf("ufa")'> <h3>Уфа <!--(УУНиТ)--></h3></div> </td>
+			
+		</tr>
+	</table>
+</div> 
+
+<div id="js-div-timetables" style="display:none">
+	<!--h4 style="color: red;margin: 0">Расписание предварительное, могут быть небольшие изменения</h4-->
+
+	<!--div id="ber" class="js-city-timetable" style="display:none">
+		<h3>Березники &ndash; филиал ПНИПУ</h3>
+		<i>г. Березники, Химиков, 10</i><br><br>
+		<table class="silver">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">14.10.2023 (сб)</td>
+				<td>11:45 &ndash; 12:00</td>
+				<td>Регистрация и открытие</td>
+				<td>ауд. 307</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 12:25</td>
+				<td>Пробный тур</td>
+				<td>ауд. 307</td>
+			</tr>
+			<tr>
+				<td>12:30 &ndash; 17:30</td>
+				<td>Основной тур</td>
+				<td>ауд. 307</td>
+			</tr>
+			<tr>
+				<td>17:30 &ndash; 18:00</td>
+				<td>Закрытие</td>
+				<td>ауд. 307</td>
+			</tr>
+
+		</table>
+		<br>
+	</div-->
+
+	<div id="urfu" class="js-city-timetable" style="display:none">
+		<h3>Екатеринбург &ndash; УрФУ (ДММиКН)</h3><!--Done 2023-->
+		<i>г. Екатеринбург, Тургенева, 4</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="5">18.10.2025 (сб)</td>
+				<td>10:00 &ndash; 11:00</td>
+				<td>Регистрация</td>
+				<td>Холл 6 этада, у лифта (Тургенева 4)</td>
+			</tr>
+		        <tr>
+				<td>11:00 &ndash; 11:30</td>
+				<td>Открытие</td>
+				<td>Актовый зал (Ленина 51)</td>
+			</tr>
+			<tr>
+				<td>11:30 &ndash; 12:30</td>
+				<td>Пробный тур</td>
+				<td>Компьютерные классы (Тургенева 4)</td>
+			</tr>
+			<tr>
+				<td>12:30 &ndash; 17:30</td>
+				<td>Основной тур</td>
+				<td>Компьютерные классы (Тургенева 4)</td>
+			</tr>
+			<tr>
+				<td>17:30 &ndash; 19:00</td>
+				<td>Разбор задач, награждение победителей, закрытие</td>
+				<td>Демидовский зал (Тургенева 4)</td>
+			</tr>
+		</table>
+		<br>
+	</div>
+
+	<!--div id="urfurtf" class="js-city-timetable" style="display:none">
+		<h3>Екатеринбург &ndash; УрФУ (ИРИТ&ndash;РтФ)</h3>
+		<i>г. Екатеринбург, Мира, 32</i><br><br>
+
+		<table class="silver">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="5">08.10.2022 (сб)</td>
+				<td>10:00 &ndash; 10:30</td>
+				<td>Регистрация</td>
+				<td>Холл 1-го этажа</td>
+			</tr>
+			<tr>
+				<td>10:30 &ndash; 10:50</td>
+				<td>Открытие</td>
+				<td>Место уточняется</td>
+			</tr>
+			<tr>
+				<td>11:00 &ndash; 11:50</td>
+				<td>Пробный тур</td>
+				<td>Компьютерные классы</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+				<td>Компьютерные классы</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Награждение, закрытие</td>
+				<td>Место уточняется</td>
+			</tr>
+		</table>
+		<br>
+	</div-->
+
+	<div id="surgu" class="js-city-timetable" style="display:none">
+		<h3>Сургут &ndash; СурГУ</h3><!--заглушка-->
+		<i>г. Сургут, ул. Энергетиков, д. 22, корпус УНИКИТ</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">10.10.2026 (сб)</td>
+				<td>11:20 &ndash; 11:30</td>
+				<td>Регистрация, открытие</td>
+				<td rowspan="4">Ауд. У605</td>
+			</tr>
+			<tr>
+				<td>11:30 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+			</tr>
+		        
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Разбор задач, закрытие</td>
+			</tr>
+		</table>
+		<br>
+	</div>
+
+	<div id="ufa" class="js-city-timetable" style="display:none">
+		<h3>Уфа &ndash; УУНиТ</h3><!--заглушка-->
+		<i>г. Уфа, ул. Заки Валиди, д. 32/2, кампус "Школы 21"</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="3">10.10.2026 (сб)</td>
+				<td>10:00 &ndash; 10:40</td>
+				<td>Регистрация</td>
+				<td>1 этаж</td>
+			</tr>
+			<tr>
+				<td>11:00 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+				<td rowspan="2">2 этаж</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+		</table>
+		<br>
+	</div>
+
+	<div id="izh" class="js-city-timetable" style="display:none">
+		<h3>Ижевск &ndash; ИжГТУ</h3><!--заглушка-->
+		<!<i>г. Ижевск, корпус 3 - ул. Студенческая, д. 42</i><br><br>
+		
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">10.10.2026 (сб)</td>
+				<td>9:45 &ndash; 10:00</td>
+				<td>Регистрация, открытие</td>
+				<td>Корпус 3, ауд. 2</td>
+			</tr>
+			<tr>
+				<td>10:00 &ndash; 11:00</td>
+				<td>Пробный тур</td>
+				<td>Компьютерные классы, корпус 3</td>			
+			</tr>
+			<tr>
+				<td>11:00 &ndash; 16:00</td>
+				<td>Основной тур</td>
+				<td>Компьютерные классы, корпус 3</td>			
+			</tr>
+			<tr>
+				<td>16:00 &ndash; 17:00</td>
+				<td>Разбор задач, награждение победителей,<br>
+				закрытие олимпиады</td>
+				<td>Корпус 3, ауд. 3</td>
+			</tr>			
+		</table>
+
+		<br>
+	</div>
+	                                                 
+	<div id="kurgan" class="js-city-timetable" style="display:none">
+		<h3>Курган &ndash; КГУ</h3><!--заглушка-->
+		<i>г. Курган, ул. Пролетарская, д. 62</i><br><br>
+		
+		<!--h4>Расписание уточняется</h4-->
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">10.10.2026 (сб)</td>
+				<td>10:30 &ndash; 11:00</td>
+				<td>Регистрация</td>
+				<td rowspan="4">Ауд. Б-307</td>
+			</tr>
+			<tr>
+				<td>11:00 &ndash; 12:00</i></td>
+				<td>Пробный тур</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Закрытие</td>
+			</tr>
+		</table>
+		<br>
+	</div>
+
+	<div id="magn" class="js-city-timetable" style="display:none">
+		<h3>Магнитогорск &ndash; МГТУ</h3><!--заглушка-->
+		<i>г. Магнитогорск, Ленина, 38 (вход со стороны ул. Калинина)</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">26.10.2024 (сб)</td>
+				<td>11:30 &ndash; 12:00</td>
+				<td>Регистрация</td>
+				<td>Ауд. 372</td>
+			</tr>
+		        <tr>
+				<td>12:00 &ndash; 12:30</td>
+				<td>Пробный тур</td>
+				<td>Ауд. 372/1</td>
+			</tr>
+			<tr>
+				<td>12:30 &ndash; 17:30</td>
+				<td>Основной тур</td>
+				<td>Ауд. 372/1</td>
+			</tr>
+			<tr>
+				<td>17:30 &ndash; 19:00</td>
+				<td>Разбор задач, закрытие</td>
+				<td>Ауд. 372/1</td>
+			</tr>
+		</table>
+		<br>
+	</div>
+
+
+	<div id="nizhvart" class="js-city-timetable" style="display:none">
+		<h3>Нижневартовск &ndash; НВГУ</h3><!--Заглушка-->
+		<i>г. Нижневартовск, ул. Дзержинского, д. 11, корпус №4</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan ="2">10.10.2026 (сб)</td>
+				<td>11:00 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+				<td rowspan="2">Ауд. 207</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+
+		</table>
+		<br>
+	</div>
+
+	<!--div id="tagil" class="js-city-timetable" style="display:none">
+		<h3>Нижний Тагил &ndash; НТГСПИ (филиал) РГППУ</h3>
+		<i>г. Нижний Тагил, Красногвардейская, 57</i><br><br>
+		<table class="silver">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="2">14.10.2023 (сб)</td>
+				<td>12:20 &ndash; 12:30</td>
+				<td>Сбор команд</td>
+				<td><i>Ауд. 212А, 213А</i></td>
+			</tr>
+			<tr>
+				<td>12:30 &ndash; 17:30</td>
+				<td>Основной тур</td>
+				<td><i>Ауд. 212А, 213А</i></td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Разбор задач</td>
+				<td>ауд. 201</td>
+			</tr>
+		</table>
+		<br>
+	</div--> 
+
+	<div id="osu" class="js-city-timetable" style="display:none">
+		<h3>Оренбург &ndash; ОГУ</h3><!--Done 2023-->
+		<i>г. Оренбург, пр. Победы, 13, корпус 3</i><br>Оренбургский госудерственный университет<br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="6">10.10.2026 (сб)</td>
+				<td>10:15 &ndash; 10:30</td>
+				<td>Регистрация</td>
+				<td rowspan="6">Ауд. 3311</td>
+			</tr>
+		        <tr>
+				<td>10:30 &ndash; 11:00</td>
+				<td>Открытие</td>
+			</tr>
+		        <tr>
+				<td>11:00 &ndash; 11:50</td>
+				<td>Пробный тур</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 17:45</td>
+				<td>Разбор задач</td>
+			</tr>
+			<tr>
+				<td>17:45 &ndash; 18:00</td>
+				<td>Закрытие</td>
+			</tr>
+		</table>
+		<br>
+	</div>
+
+	<div id="perm" class="js-city-timetable" style="display:none">
+		<h3>Пермь &ndash; ПГНИУ</h3> <!--заглушка-->
+		<i>г. Пермь, ул. Генкеля, д. 8</i><br><br>
+                <table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">10.10.2026 (сб)</td>
+				<td>10:30 &ndash; 11:00</td>
+				<td>Регистрация, открытие</td>
+				<td>Ауд. 403/8</td>
+			</tr>
+			<tr>
+				<td>11:00 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+				<td rowspan="3">Ауд. 401/8, 403/8</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Закрытие</td>
+			</tr>
+
+		        <!--tr>
+				<td><i>время уточняется</i></td>
+				<td>Размещение команд в аудиториях.</td>
+				<td><i>место уточняется</i></td>
+			</tr>
+			<tr>
+				<td>12:30 &ndash; 17:30</td>
+				<td>Основной тур</td>
+				<td><i>место уточняется</i></td>
+			</tr-->
+
+		</table>
+		<br>
+	</div>
+
+	<div id="permpu" class="js-city-timetable" style="display:none">
+		<h3>Пермь &ndash; ПНИПУ</h3> <!--заглушка-->
+		<i>г. Пермь, ул. Профессора Поздеева, д. 7</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="5">10.10.2026 (сб)</td>
+				<td>10:00 &ndash; 10:30</td>
+				<td>Регистрация</td>
+				<td rowspan="2">2 этаж, ауд. 229</td>
+			</tr>
+			<tr>
+				<td>10:30 &ndash; 11:00</td>
+				<td>Открытие</td>
+			</tr>
+		        <tr>
+				<td>11:00 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+				<td rowspan="2">Ауд. 127, 128, 226, 229, 230</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Разбор задач</td>
+				<td>ауд. 229</td>
+			</tr>
+
+		</table>
+		<br>
+	</div>
+
+
+	<div id="sykt" class="js-city-timetable" style="display:none">
+		<h3>Сыктывкар &ndash; СГУ</h3><!--заглушка-->
+		<i>г. Сыктывкар, Октябрьский пр-т 55, 1 корпус СГУ имени П. Сорокина</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+		        <tr>
+				<td rowspan="2">10.10.2026 (сб)</td>
+				<td>9:00 &ndash; 10:00</td>
+				<td>Регистрация, пробный тур</td>
+				<td rowspan="2">Ауд. 236</td>			
+			</tr>
+			<tr>
+				<td>10:00 &ndash; 15:00</td>
+				<td>Основной тур</td>
+			</tr>
+			<!--tr>
+				<td>15:30 &ndash; 16:00</td>
+				<td>Закрытие, награждение</td>
+				<td>ауд. 245, 247</td>
+			</tr-->
+		</table>
+		<br>
+	</div>
+
+	<div id="sogu" class="js-city-timetable" style="display:none">
+		<h3>Тюмень &ndash; ТИУ</h3><!--заглушка-->
+		<i>г. Тюмень, ул. Мельникайте, 70</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">10.10.2026 (сб)</td>
+				<td>11:00 &ndash; 11:30</td>
+				<td>Регистрация, рассадка</td>
+				<td>Холл 1-й этаж</td>
+			</tr>
+		        <tr>
+				<td>11:30 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+				<td>Ауд. 504, 510, 513</td>
+			</tr>
+		        <!--tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Комната организаторов и сопровождающих</td>
+				<td>ауд. 310</td>
+			</tr-->
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+				<td>Ауд. 504, 510, 513</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Разбор задач</td>
+				<td>Ауд. 510</td>
+			</tr>
+		</table>
+		<br>
+	</div>
+
+	<!--div id="tsu" class="js-city-timetable" style="display:none">
+		<h3>Тюмень &ndash; ТюмГУ</h3>
+		<i>г. Тюмень, ул. Семакова 18</i><br><br>
+		<table class="silver">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">08.10.2022 (сб)</td>
+				<td>11:20 &ndash; 11:30</td>
+				<td>Регистрация</td>
+				<td>ауд. 201</td>
+			</tr>
+		        <tr>
+				<td>11:15 &ndash; 11:30</td>
+				<td>Открытие</td>
+				<td>Место уточняется</td>
+			</tr>
+		        <tr>
+				<td>11:30 &ndash; 11:55</td>
+				<td>Пробный тур</td>
+				<td>ауд. 201</td>
+			</tr>
+		       	<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+				<td>ауд. 201</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Разбор задач и закрытие</td>
+				<td>ауд. 201</td>
+			</tr>
+		</table>
+		<br>
+	</div-->
+
+
+	<div id="ukhta" class="js-city-timetable" style="display:none">
+		<h3>Ухта &ndash; УГТУ</h3>
+		<i>г. Ухта, улица Сенюкова, д. 15, УГТУ, корпус К</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>                    	
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="5">18.10.2025 (сб)</td>
+				<td>8:30 &ndash; 9:30</td>
+				<td>Регистрация</td>
+				<td>Корпус К, ауд. 506</td>
+			</tr>
+			<tr>
+				<td>9:30 &ndash; 10:00</td>
+				<td>Открытие</td>
+				<td>Корпус К, ауд. 506</td>
+			</tr>
+			<tr>
+				<td>10:00 &ndash; 10:30</td>
+				<td>Пробный тур</td>
+				<td>Корпус К, компьютерные классы</td>
+			</tr>
+			<tr>
+				<td>10:30 &ndash; 15:30</td>
+				<td>Основной тур</td>
+				<td>Корпус К, компьютерные классы</td>
+			</tr>
+			<tr>
+				<td>15:30 &ndash; 16:30</td>
+				<td>Разбор задач, награждение победителей, закрытие</td>
+				<td>Корпус К, ауд. 506</td>
+			</tr>
+
+
+		</table>
+		<br>
+	</div>
+
+	<div id="chsu" class="js-city-timetable" style="display:none">
+		<h3>Челябинск &ndash; ЧелГУ</h3><!--done 2023-->
+		<i>г. Челябинск, Братьев Кашириных, 129</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<!--tr>
+				<td rowspan="2">18.10.2025 (сб)</td>
+				<td>11:30 &ndash; 12:00</td>
+				<td>Регистрация</td>
+				<td>Ауд. 418</td>
+			</tr-->
+
+			<tr>
+				<td rowspan="2">10.10.2026 (сб)</td>
+				<td>11:00 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+				<td rowspan="2">Ауд. 422</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+			<!--tr>
+				<td>17:30 &ndash; 19:00</td>
+				<td>Разбор задач</td>
+				<td>Ауд. 443</td>
+			</tr-->
+		</table>
+		<br>
+	</div>
+
+	<div id="susu" class="js-city-timetable" style="display:none">
+		<h3>Челябинск &ndash; ЮУрГУ</h3><!-- done 2023-->
+		<i>г. Челябинск, проспект Ленина, 87 (3БВ учебный корпус)</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">10.10.2026 (сб)</td>
+				<td>10:00 &ndash; 11:00</td>
+				<td>Регистрация</td>
+				<td>Холл 1 этаж</td>
+			</tr>
+			<tr>
+				<td>11:00 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+				<td>327/3Б</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+				<td>327/3Б</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Разбор задач</td>
+				<td>327/3Б</td>
+			</tr>
+		</table>
+		<br>
+	</div>
+
+	<div id="hse" class="js-city-timetable" style="display:none">
+		<h3>Пермь &ndash; ВШЭ</h3><!--Заглушка-->
+		<i> г. Пермь, бульвар Гагарина, д.37а, корпус №3</i><br><br>
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">10.10.2026 (сб)</td>
+				<td>10:30 &ndash; 11:00</td>
+				<td>Регистрация, открытие</td>
+				<td>Ауд. 501</td>
+			</tr>
+			<tr>
+				<td>11:00 &ndash; 12:00</td>
+				<td>Пробный тур</td>
+				<td rowspan="2">Ауд. 509, 510</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 17:00</td>
+				<td>Основной тур</td>
+			</tr>
+			<tr>
+				<td>17:00 &ndash; 18:00</td>
+				<td>Разбор задач, закрытие</td>
+				<td>Ауд. 501</td>
+			</tr>
+		</table>
+
+
+		<br>
+	</div>
+
+	<!--div id="ster" class="js-city-timetable" style="display:none">
+		<h3>Стерлитамак &ndash; СФ УУНиТ</h3>
+		<i>г. Стерлитамак, пр. Ленина, 37, корпус факультета математики и информационных технологий</i><br><br>
+
+		<table class="silver" width="800px">
+			<tr>
+				<th>Дата</th>
+				<th>Время</th>
+				<th>Мероприятие</th>
+				<th>Место проведения</th>
+			</tr>
+			<tr>
+				<td rowspan="4">26.10.2024 (сб)</td>
+				<td>11:00 &ndash; 12:00</td>
+				<td>Регистрация, открытие</td>		
+				<td>Ауд. 208</td>
+			</tr>
+			<tr>
+				<td>12:00 &ndash; 12:30</td>
+				<td>Пробный тур</td>
+				<td>Ауд. 203, 206, 208, 214</td>
+			</tr>
+			<tr>
+				<td>12:30 &ndash; 17:30</td>
+				<td>Основной тур</td>
+				<td>Ауд. 203, 206, 208, 214</td>
+			</tr>
+			<tr>
+				<td>17:30 &ndash; 18:00</td>
+				<td>Закрытие</td>
+				<td>Ауд. 208</td>
+			</tr>
+		</table>
+
+		<br>
+	</div-->
+
+	<div style="float:left;color:red;font-weight:bold;">Время местное</div>
+	<div class="site-button" style="float:right;margin:0;font-weight: bold;" onclick="showCities()">Назад к выбору площадки</div>
+</div>
+
+  
+  <p style="color: black; text-align: center;">
+    Эту страницу можно найти на сайте
+      <a href="http://sp.urfu.ru/" style="color:black;">Уральские олимпиады</a>
+    по адресу
+      <a href="db44fcbd54a4cdcc.html" style="color:black;">http://sp.urfu.ru/qf/2026/qual/timetable_1_8.html</a>
+  </p>
+  
+  
+
+  <!-- VK Widget -->
+  <div id="vk_community_messages"></div>
+  
+</body>
+</html>

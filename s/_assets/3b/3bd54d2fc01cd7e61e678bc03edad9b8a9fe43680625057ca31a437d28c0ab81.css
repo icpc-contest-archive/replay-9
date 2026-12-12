@@ -1,0 +1,45 @@
+  table {
+    margin: auto; 
+    font-family: Arial,Helvetica,sans-serif;
+    font-size: 12px;
+    color: black;     
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;    
+    border-collapse: collapse;    
+  }
+
+  table th {
+    background-color: lightgray;
+    text-align: center;
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;    
+    padding-left: 5px;
+    padding-right: 5px;    
+  }
+
+  table tr {
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    background-color: white; 
+  }
+
+  table tr td {
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    text-align: center;
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+
+  table tr#odd {
+    border-style: solid;
+    border-width: 1px;
+    border-color: black;
+    background-color: #e5efef;     
+  }
+
+  
