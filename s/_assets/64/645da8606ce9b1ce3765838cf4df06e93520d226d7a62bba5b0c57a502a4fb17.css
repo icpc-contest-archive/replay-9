@@ -1,0 +1,21 @@
+.bg-light-redtext {
+	color: #e70000;
+}
+
+a {
+	color: #0066ff;
+}
+
+body {
+	color: #1f1f1f;
+}
+
+
+code {
+	color: #e31574;
+}
+
+body .navbar-light .navbar-nav .nav-link {
+	color: rgba(0,0,0,.6);
+}
+

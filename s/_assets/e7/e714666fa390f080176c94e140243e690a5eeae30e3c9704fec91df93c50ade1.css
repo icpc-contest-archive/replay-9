@@ -1,0 +1,117 @@
+* {
+    padding: 0;
+    margin: 0;
+} 
+
+body {
+    background: #F9F9F7  url('https://web.archive.org/web/20240415071753im_/https://cse.buffalo.edu/ACM-BCB2011/images/a1.gif');
+    background-repeat: repeat-x;
+    font-family: Georgia, Calibri, Arial, Helvetica, sans-serif;
+    font-size:11pt;
+	line-height: 1.2em; 
+}
+a {
+	color: #3B6EBF;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+
+#wrap {
+margin: auto;
+width: 924px;
+background: url('https://web.archive.org/web/20240415071753im_/https://cse.buffalo.edu/ACM-BCB2011/images/midd.gif');
+background-repeat: repeat-y;
+}
+
+#top { 
+background: url('https://web.archive.org/web/20240415071753im_/https://cse.buffalo.edu/ACM-BCB2011/images/topp1.gif') no-repeat;
+height: 6px;
+}
+
+#content {
+padding: 0px 15px 0px 25px;
+}
+
+#bottom {
+
+background: #fff url('https://web.archive.org/web/20240415071753im_/https://cse.buffalo.edu/ACM-BCB2011/images/bott.jpg');
+height: 20px;
+}
+
+
+.header {
+height: 175px;
+background: #F9F9F7 url('https://web.archive.org/web/20240415071753im_/https://cse.buffalo.edu/ACM-BCB2011/images/hidr.JPG');
+}
+
+.header h1 { padding-left: 17px; padding-top: 12px; font-size: 22px; color: #FFF; }
+.header h1 a { font-size: 24px; font-weight:bold; color: #FFF; text-decoration: none; font-family: Calibri, "Times New Roman", Times, serif}
+.header h3 { padding-left: 17px; padding-top: 0px; font-size: 16px; color: #00f; line-height:34px }
+
+.breadcrumbs { 
+    background: #F6F9FB; 
+	border-bottom: 1px solid #E1E1E1; 
+	padding: 5px;
+}
+	
+.middle {
+	float:right;
+	width: 710px;
+	margin: 0 0px 0 5px;
+	padding: 1% 0%;
+	text-align: justify;
+}
+
+.right {
+	float: left;
+	width: 120px;
+	margin: 0 0 0 0 ;
+	background-color: #fff
+	
+}
+
+.right ul {
+	padding: 0px 0 0px 0px;
+	margin:0;
+}
+
+.right li {
+	margin-bottom:5px;
+	list-style-type: square;
+	color: #3B6EBF;
+	
+}
+
+
+.middle h2 { color: #3B6EBF; font-size: 16px; margin-bottom: 10px; margin-top: 10px;}
+.right h2 { color: #3B6EBF; font-size: 14px; margin-top: 15px;}
+
+
+#clear {
+	display: block;
+	clear: both;
+	width: 100%;
+	height:1px;
+	overflow:hidden;
+}
+
+#footer {
+	text-align: center;
+	color: #666;
+}
+
+
+.parag {
+	margin-left: 15px;
+	
+	
+}
+
+ul, ol {
+	margin-left: 2em;
+}
+
